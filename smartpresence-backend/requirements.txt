@@ -1,0 +1,19 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+pydantic==2.10.3
+pydantic-settings==2.7.0
+
+# Détection faciale
+deepface==0.0.93
+opencv-python==4.10.0.84
+
+# Comptage de personnes
+ultralytics==8.3.53
+
+# Utilitaires
+python-multipart==0.0.20
+numpy==1.26.4
+Pillow==11.0.0
